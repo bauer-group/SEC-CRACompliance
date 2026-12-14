@@ -26,11 +26,13 @@
   "lint-staged": {
     "docs/**/*.md": "markdownlint-cli2 --fix"
   },
+  "//": "overrides: markdownlint's micromark-extension-math 3.1.0 declares katex ^0.16 and vitepress-plugin-rss declares sharp ^0.34; no release of either reaches the patched katex 0.18.2 / sharp 0.35.5, so the overrides lift only those copies. Drop an entry once the parent updates.",
   "overrides": {
     "smol-toml": ">=1.7.1",
-    "sharp": "^0.35.4",
+    "sharp": "^0.35.6",
     "glob@<14.0.6": "^14.0.8",
-    "minimatch@>=7.0.0 <11.0.10": "^11.0.10"
+    "minimatch@>=7.0.0 <11.0.10": "^11.0.10",
+    "katex@<0.18.2": "^0.18.2"
   },
   "devDependencies": {
     "husky": "^9.1.7",
